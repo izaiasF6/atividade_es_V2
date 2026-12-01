@@ -13,6 +13,16 @@ public class Main {
 
         System.out.println();
 
-        //TODO: continuar demonstração de uso do código
+        // Estratégia 2: entrega econômica
+        System.out.println("=== Opção 2 ===");
+        app.setEstrategia(new FreteEconomico());
+        app.calcularFrete(distancia);
+
+        System.out.println();
+
+        // Estratégia 3: entrega expressa
+        System.out.println("=== Opção 3 ===");
+        app.setEstrategia(new FreteExpresso());
+        app.calcularFrete(distancia);
     }
 }
